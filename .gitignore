@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.DS_Store
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Docker
+*.log
+.env
+.dockerignore
+Dockerfile
+docker-compose*.yml
+
+# Project specific
+staticfiles/
+media/
+uploads/
